@@ -16,6 +16,6 @@ NPSP How-To Writing Guidelines
 [How to Review a Video](https://github.com/SFDO-Community-Sprints/NPSP-Videography/wiki/How-to-Review-a-Video)
 
 ## Steering Committee Members (we can help!)
-* Bill Floria
+* Bill Florio
 * Charies Van Liew
 * Barbara Christensen 
