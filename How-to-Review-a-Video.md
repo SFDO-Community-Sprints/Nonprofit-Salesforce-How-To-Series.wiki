@@ -4,7 +4,7 @@
 
 
 * **Get your own org**. Follow along in a Salesforce org with NPSP installed. We recommend using a new install, as our videos show the base package only. You can sign up for a [30-day NPSP trial](https://www.salesforce.org/trial/npsp/). 
-> Note: you can’t reuse your own salesforce user name to sign up, but you just need to format the user name like an email,   yourname+video@npspvideos.com, for example. Use a real email where the signup asks for Email, so you get the link to activate. 
+>*  Note: you can’t reuse your own salesforce user name to sign up, but you just need to format the user name like an email,   yourname+video@npspvideos.com, for example. Use a real email where the signup asks for Email, so you get the link to activate. 
 
 
 How to record edits:
