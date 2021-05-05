@@ -7,10 +7,10 @@
   * Note: you can’t reuse your own salesforce user name to sign up, but you just need to format the user name like an email,   yourname+video@npspvideos.com, for example. Use a real email where the signup asks for Email, so you get the link to activate. 
 
 
-How to record edits:
-For copy edits, additions, and reworking the order of sentences, feel free to edit the text directly, no need to use track changes.
-If you have any questions or comments to record (ideas for how the walkthrough should flow welcome), please use Insert Comment. Please tag barbara@percolatorconsulting.com with any questions.
-If you feel the script needs a large changes, please copy the original script at the bottom of the document and then feel free to edit directly. This is just to help the Videography and Salesforce.org team follow the thread. Thanks!
+* How to record edits:
+    * For copy edits, additions, and reworking the order of sentences, feel free to edit the text directly, no need to use track changes.
+    * If you have any questions or comments to record (ideas for how the walkthrough should flow welcome), please use Insert Comment. Please tag barbara@percolatorconsulting.com with any questions.
+    * If you feel the script needs a large changes, please copy the original script at the bottom of the document and then feel free to edit directly. This is just to help the Videography and Salesforce.org team follow the thread. Thanks!
 
 What to look for:
 Before you get started: Please review the writing standards & style (Step 2 in the videography guide) and review a few of the existing videos to get a sense of our style.
