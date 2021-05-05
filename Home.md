@@ -4,7 +4,7 @@ We manage our projects in the Projects tab! From there you can see the progress 
 
 ## Instructions here in the wiki (work in progress):
 
-Steps to creating an NPSP How-To Video
+[5 Steps to creating an NPSP How-To Video](https://docs.google.com/document/d/1zGtKyt2v8quwAJmXC3UQL3Dj07ltKosIJdH-Ldwy2MM/edit)
 
 NPSP How-To Writing Guidelines
 
