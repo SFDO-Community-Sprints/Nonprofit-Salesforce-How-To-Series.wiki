@@ -11,7 +11,7 @@ We manage our projects in the Projects tab! From there you can see the progress 
 
 [5 Steps to creating an NPSP How-To Video](https://docs.google.com/document/d/1zGtKyt2v8quwAJmXC3UQL3Dj07ltKosIJdH-Ldwy2MM/edit) -needs update for github
 
-NPSP How-To Writing Guidelines
+[Writing Guidelines](https://github.com/SFDO-Community-Sprints/NPSP-Videography/wiki/NPSP-How-To-Video-Writing-Guidelines)
 
 [How to Review a Video](https://github.com/SFDO-Community-Sprints/NPSP-Videography/wiki/How-to-Review-a-Video)
 
