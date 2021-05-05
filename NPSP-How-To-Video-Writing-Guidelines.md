@@ -1,4 +1,4 @@
-Below are some guidelines for writing the video script. You can also check out this Sample Script for an idea of the style.
+Below are some guidelines for writing scripts for NPSP How-To Videos. You can also check out this Sample Script for an idea of the style.
 
 * Intro - Start each script with something similar to - “Let’s take a look at how to… *create a Contact* ... in the Nonprofit Starter Pack.”
 First Person Plural (We) - We want the viewer to feel part of the team so we always write our scripts in first person plural (we).
