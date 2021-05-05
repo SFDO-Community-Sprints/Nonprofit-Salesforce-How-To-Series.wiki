@@ -13,7 +13,7 @@
     * If you feel the script needs a large changes, please copy the original script at the bottom of the document and then feel free to edit directly. This is just to help the Videography and Salesforce.org team follow the thread. Thanks!
 
 * **What to look for:**
-    * Before you get started: Please review the writing standards & style (Step 2 in the videography guide) and review a few of the existing videos to get a sense of our style.
+    * Before you get started: Please review the writing standards & style and review a few of the existing videos to get a sense of our style, if needed.
     * You can find a list of acceptable sample data here. Please verify each script uses it. If not, change names to match the sample data provided, or comment if you have questions.
     * Review the documentation linked at the top of the script as needed. Each video is usually based on a single piece of documentation.
     * Use your beginner’s/learner’s eye: 
