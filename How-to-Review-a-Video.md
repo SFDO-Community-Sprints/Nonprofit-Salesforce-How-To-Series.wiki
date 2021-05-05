@@ -1,10 +1,10 @@
 # NPSP Videography: How to Review Scripts
 
-Put your name in shining lights! Please add your name on the top of the script under Reviewer. Also note that at the top, there is a link the NPSP Documentation each script is based on.
+* Put your name in shining lights! Please add your name on the top of the script under **Reviewer**. Also note that at the top, there is a link the NPSP Documentation each script is based on.
 
 
-Get your own org. Follow along in a Salesforce org with NPSP installed. We recommend using a new install, as our videos show the base package only. You can sign up for a 30-day NPSP trial. 
-Note: you can’t reuse your own salesforce user name to sign up, but you just need to format the user name like an email,   yourname+video@npspvideos.com, for example. Use a real email where the signup asks for Email, so you get the link to activate. 
+* **Get your own org**. Follow along in a Salesforce org with NPSP installed. We recommend using a new install, as our videos show the base package only. You can sign up for a [30-day NPSP trial](https://www.salesforce.org/trial/npsp/). 
+> Note: you can’t reuse your own salesforce user name to sign up, but you just need to format the user name like an email,   yourname+video@npspvideos.com, for example. Use a real email where the signup asks for Email, so you get the link to activate. 
 
 
 How to record edits:
