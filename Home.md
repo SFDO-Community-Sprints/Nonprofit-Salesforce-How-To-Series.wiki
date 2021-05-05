@@ -18,6 +18,6 @@ We manage our projects in the Projects tab! From there you can see the progress 
 * [How to Review a Video](https://github.com/SFDO-Community-Sprints/NPSP-Videography/wiki/How-to-Review-a-Video)
 
 ## Steering Committee Members (we can help!)
-* Bill Florio 
+* Bill Florio [@billflorio]
 * Charies Van Liew [@charisevl]
 * Barbara Christensen [@barbarachristensen]
