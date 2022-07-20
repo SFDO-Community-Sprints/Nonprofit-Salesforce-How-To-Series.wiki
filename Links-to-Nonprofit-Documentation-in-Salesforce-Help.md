@@ -1,5 +1,6 @@
-We create videos for Nonprofit Salesforce products that are free to use and have good documentation that needs video.
-Here is a list of the landing page for the Salesforce.org document sets we support currently (Updated 2022, Salesforce Help links).
+We create videos for Nonprofit Salesforce products that are free to use and have good documentation already created. All of our videos are linked within the Salesforce Help articles.
+
+Linked below are landing pages for the Salesforce.org document sets we currently support (Updated 2022, Salesforce Help links).
 
 [Nonprofit Success Pack](https://help.salesforce.com/s/articleView?id=sfdo.Nonprofit_Success_Pack.htm)
 
