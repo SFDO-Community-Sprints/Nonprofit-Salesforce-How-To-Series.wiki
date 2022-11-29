@@ -4,6 +4,8 @@ We manage our projects in the Projects tab! From there you can see the progress 
 
 ## Important Links:
 
+* [Videos in Progress board](https://github.com/SFDO-Community-Sprints/Nonprofit-Salesforce-How-To-Series/projects/4)
+
 * [Sample Script](https://docs.google.com/document/d/1uvOblGaCT5CYp9WavSy06AlfWdkGpqlU2BBg0rVMDvI/edit?usp=sharing)
 
 * [Acceptable Sample Data](https://docs.google.com/spreadsheets/d/1ggYTzh7o48H1_62bsETIEjifSgb6GfEPm9zyvWWF1e4/edit?usp=sharing)
