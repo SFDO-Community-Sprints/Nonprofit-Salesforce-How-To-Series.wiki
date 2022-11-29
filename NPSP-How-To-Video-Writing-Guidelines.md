@@ -6,7 +6,7 @@ Below are some guidelines for writing scripts for NPSP How-To Videos. You can al
 * **Content** - The content should follow the existing NPSP documentation as a guide since it has already been curated by Salesforce.org.
 * **Flow **- There should be a logical and simple flow from one step to the next.
 * **Length** - You should be able to comfortably read the script in two minutes or less.
-* **Give Space **- Try clicking around on the screen as you read your script to make sure you’ve left room for the actual configuration steps in the screen recording.
+* **Give Space**- Try clicking around on the screen as you read your script to make sure you’ve left room for the actual configuration steps in the screen recording.
 * **Lightning** - Use the Lightning UI only.
 * **Outro** - End each script with something similar to - “For more information about setup and best practices, check out the NPSP documentation. Thanks for watching.”
 
