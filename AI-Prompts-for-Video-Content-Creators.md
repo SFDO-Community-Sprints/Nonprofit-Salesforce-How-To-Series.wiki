@@ -80,6 +80,7 @@ Pro Tips:
 3. **Follow-up prompt** : To better understand the generated response, ask ChatGPT "What did you change?" to list the specific changes made.
 
 Ready-to-Copy Prompt | Contributed by Shelley Bolt & Won Moon Cho
+
 Copy edit the text below. Identify grammatical errors and suggest ways to enhance content. Correct any and all third person pronouns to first person plural language style, such as "we" or "us."
 _**[insert VIDEO SCRIPT here]**_
 
