@@ -205,15 +205,5 @@ _**[insert text to translate - note: use quotation marks for all Salesforce prod
 
   -
 ##### Twitter-Rob Lennon - [10 Techniques to Get Ahead with AI](https://twitter.com/thatroblennon/status/1610316022174683136)
-  -
 ##### Notion-Marcus Ramsey - [Best ChatGPT Resources](https://island-stretch-3e4.notion.site/Best-Chat-GPT-Resources-b54f0284c7644583b59dd9a332f46af8)
-  -
 ##### Article-Maxwell Timothy - [How to Use ChatGPT as a Language Translation Tool](https://www.makeuseof.com/how-to-translate-with-chatgpt/)
-
-#####
-
-
-#####
-
-
-1
