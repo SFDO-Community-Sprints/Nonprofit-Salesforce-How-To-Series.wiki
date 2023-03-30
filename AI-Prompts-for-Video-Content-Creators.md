@@ -134,28 +134,40 @@ _**[insert text to translate - note: use quotation marks for all Salesforce prod
 #### GitHub
 
 [Community Sprint - Nonprofit How-To-Series](https://github.com/SFDO-Community-Sprints/Nonprofit-Salesforce-How-To-Series/projects/4)
+
 [Videos in Progress](https://github.com/SFDO-Community-Sprints/Nonprofit-Salesforce-How-To-Series/projects/4)
+
 [Writing Guidelines](https://github.com/SFDO-Community-Sprints/Nonprofit-Salesforce-How-To-Series/wiki/NPSP-How-To-Video-Writing-Guidelines)
+
 [How to Review a Video](https://github.com/SFDO-Community-Sprints/Nonprofit-Salesforce-How-To-Series/wiki/How-to-Review-a-Video)
 #### Google Doc
 
 [Script Document (CLONE)](https://docs.google.com/document/d/1xEjSyuxgAhqPoDDQH7VReYW4VGQg-sdoJMmjEV6FopI/edit)
+
 [5-Steps to Creating an NPSP How-to Video](https://docs.google.com/document/d/1zGtKyt2v8quwAJmXC3UQL3Dj07ltKosIJdH-Ldwy2MM/edit)
+
 [Sample Script - Send Email Acknowledgements](https://docs.google.com/document/d/1uvOblGaCT5CYp9WavSy06AlfWdkGpqlU2BBg0rVMDvI/edit)
+
 #### Trailblazer Community Groups
 
 [Salesforce.org Hub](https://powerofus.force.com/articles/Resource/NPSP-Send-Email-Acknowledgments)
+
 [Sprint's Community Resources (SCR)](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000kQ1NSAU?tab=discussion&sort=LAST_MODIFIED_DATE_DESC)
 
 #### AI Chat Tools
 
 [ChatGPT](https://chat.openai.com/chat)
+
 [Bing Chat](https://www.bing.com/new)
+
 [Perplexity.ai](https://www.perplexity.ai/)
+
 [Chatsonic.ai](https://writesonic.com/chat)
+
 #### AI Copywriting Tools
 
 [Copy.ai](https://www.copy.ai/)
+
 [WriteSonic.com](https://writesonic.com/chat)
 
 [Rytr.me](https://rytr.me/)
