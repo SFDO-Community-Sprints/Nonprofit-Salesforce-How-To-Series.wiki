@@ -8,9 +8,9 @@ PRESENTED BY Community Sprint Team | March 2023
 
 Welcome to the ChatGPT Prompts for Video Content Creators, a free community-led resource designed for Salesforce Trailblazers worldwide who are eager to harness the power of ChatGPT prompts for inclusive video content.
 
-The[Nonprofit Salesforce How-To Series](https://www.youtube.com/channel/UC8kDDLRZzDdOBS24al99Kag) YouTube channel is dedicated to providing short, easy-to-follow videos to help nonprofit administrators and users to configure, utilize, and follow best practices for the Nonprofit Cloud on Salesforce experience, including the Nonprofit Success Pack (NPSP) and other community-created applications.
+The [Nonprofit Salesforce How-To Series](https://www.youtube.com/channel/UC8kDDLRZzDdOBS24al99Kag) YouTube channel is dedicated to providing short, easy-to-follow videos to help nonprofit administrators and users to configure, utilize, and follow best practices for the Nonprofit Cloud on Salesforce experience, including the Nonprofit Success Pack (NPSP) and other community-created applications.
 
-The[Community-led Project](https://www.salesforce.org/resources/commons/) brings together volunteer Salesforce Admins, Developers, Architects, Content Designers from diverse backgrounds and expertise levels to make using Salesforce technology easier for nonprofits and schools. The Commons Sprint Events emphasize collaboration and community-driven solutions while addressing the challenges often faced by AI tools, such as how to get started, address inaccuracies that necessitate human moderation and fact-checking.
+The [Community-led Project](https://www.salesforce.org/resources/commons/) brings together volunteer Salesforce Admins, Developers, Architects, Content Designers from diverse backgrounds and expertise levels to make using Salesforce technology easier for nonprofits and schools. The Commons Sprint Events emphasize collaboration and community-driven solutions while addressing the challenges often faced by AI tools, such as how to get started, address inaccuracies that necessitate human moderation and fact-checking.
 
 Special thanks to the March 2023 sprint volunteers who contributed their expertise to research, design, test and share AI Prompts for video content, ultimately helping nonprofit customers succeed in their Salesforce journey.
 
