@@ -157,13 +157,19 @@ _**[insert text to translate - note: use quotation marks for all Salesforce prod
 
 [Copy.ai](https://www.copy.ai/)
 [WriteSonic.com](https://writesonic.com/chat)
+
 [Rytr.me](https://rytr.me/)
+
 #### AI Prompt Repositories
 
 Github - [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts)
+
 Blog-WriteSonic - [160 ChatGPT Prompts for Video Content](https://writesonic.com/blog/chatgpt-prompts/)
+
 #### Enablement Resources
 
 Twitter-Rob Lennon - [10 Techniques to Get Ahead with AI](https://twitter.com/thatroblennon/status/1610316022174683136)
+
 Notion-Marcus Ramsey - [Best ChatGPT Resources](https://island-stretch-3e4.notion.site/Best-Chat-GPT-Resources-b54f0284c7644583b59dd9a332f46af8)
+
 Article-Maxwell Timothy - [How to Use ChatGPT as a Language Translation Tool](https://www.makeuseof.com/how-to-translate-with-chatgpt/)
