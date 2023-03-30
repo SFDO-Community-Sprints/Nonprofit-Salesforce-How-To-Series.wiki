@@ -40,7 +40,7 @@
 Optional [copy and paste help article] </p>
 
 ***
-# ChatGPT Example
+ChatGPT Example
 
 Write a how-to video series outline related to Salesforce NPSP configure gift entry. Identify key subtopics from [Salesforce Help](https://help.salesforce.com/s/articleView?id=sfdo.NPSP_Gift_Entry.htm&type=5). For each subtopic, generate ideas for `tips`, `pain points`, `actions`, `specific examples`. Each specific example should demonstrate how to apply the advice in a real scenario and what the result could be. Each should be 4 sentences long. Contain as much information as possible with as little text as possible. Use `Global English` to make content and context accessible for non-native comprehension.
 
