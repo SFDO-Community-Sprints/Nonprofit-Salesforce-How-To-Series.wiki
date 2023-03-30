@@ -1,9 +1,7 @@
 Salesforce.org - The Commons March 2023
 A free community-led resource designed for Trailblazers who are eager to harness the power of AI prompts for inclusive video content
 
-PRESENTED BY
-
-Community Sprint Team | March 2023
+PRESENTED BY Community Sprint Team | March 2023
 
 ##
 
