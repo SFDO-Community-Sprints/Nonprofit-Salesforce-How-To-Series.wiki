@@ -45,5 +45,19 @@ ChatGPT Example
 Write a how-to video series outline related to Salesforce NPSP configure gift entry. Identify key subtopics from [Salesforce Help](https://help.salesforce.com/s/articleView?id=sfdo.NPSP_Gift_Entry.htm&type=5). For each subtopic, generate ideas for `tips`, `pain points`, `actions`, `specific examples`. Each specific example should demonstrate how to apply the advice in a real scenario and what the result could be. Each should be 4 sentences long. Contain as much information as possible with as little text as possible. Use `Global English` to make content and context accessible for non-native comprehension.
 
 ***
+<h3>2. Write Video Script Prompts </h3>
 
+**Pro Tips:**
+
+- **Use first person plural:** To create a more inclusive and engaging experience for your viewers, consider using first person plural language in your video script. This will help your audience feel like they are part of the conversation and increase their investment in the content.
+
+- **Use the AI prompts as a starting point:** While AI prompts can be a great way to generate ideas and inspiration for your video script, don't rely on them too heavily. Instead, use the prompts as a starting point and build your own unique content from there.
+
+- **Reference the documentation URL:** ChatGPT is an AI language model that learns from the data it is trained on. By providing a documentation URL, you can help ChatGPT understand the specific details and context of your topic. This will allow ChatGPT to generate more accurate and relevant prompts, which can be incredibly useful when writing video scripts.
+
+- **Be clear and concise:** Write your prompts in simple and clear language. Avoid using technical jargon or complex sentences that might confuse the viewer.
+
+- **Identify the purpose:** Make sure the prompts align with the overall purpose of the video. The prompts should be relevant to the topic and help the viewer understand the content.
+
+- **Break it down:** Divide the video into sections and write prompts for each section. This can help the viewer understand the structure of the video and what to expect.
 
