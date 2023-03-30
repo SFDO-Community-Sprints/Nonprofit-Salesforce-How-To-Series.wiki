@@ -95,6 +95,7 @@ _**[insert VIDEO SCRIPT here]**_
 3. [ChatGPT](https://chat.openai.com/chat) which is a free tool can help you get suggestions based on keywords like Salesforce NPSP/Salesforce/New Nonprofit Cloud etc
 
 Ready-to-Copy Prompt | Contributed by Monika & Akash
+
 Translate_**[]**_ to _**[]**_, first without style transfer and then using style transfer to make the translated text suitable for a _ **Salesforce User.** _ The text to be translated is from the perspective of a Salesforce professional and should use appropriate Salesforce product and feature terms in quotes instead of generic words.
 Text to translate: _**[insert text to translate - note: use quotation marks for all Salesforce product or features terminology]**_
 
@@ -102,6 +103,7 @@ Text to translate: _**[insert text to translate - note: use quotation marks for 
 **Example Prompt to Pick data from a URL:** _
 
 ChatGPT Example | Contributed by: Akash Mishra
+
 Translate **[text from "https://help.salesforce.com/s/products/sales"]** to **[French language]**, first without style transfer and then using style transfer to make the translated text suitable for a **Salesforce User**. The text to be translated is from the perspective of a Salesforce professional and should use appropriate Salesforce product and feature terms in quotes instead of generic words. Note: use quotation marks for all Salesforce product or features terminology
 
 **Prompt Translation to French** :
@@ -113,6 +115,7 @@ _**[insert text to translate - note: use quotation marks for all Salesforce prod
 **Example Prompt to Pick data from a Github Readme URL:** _
 
 ChatGPT Example | Contributed by: Akash Mishra
+
 Translate **[text from "https://github.com/SFDO-Community-Sprints/summit-events-app-documentation#readme"]** to **[French language]**, first without style transfer and then using style transfer to make the translated text suitable for a **Salesforce Administrator**. The text to be translated is from the perspective of a Salesforce professional and should use appropriate Salesforce product and feature terms in quotes instead of generic words.
 
 **Prompt Translation to French** :
