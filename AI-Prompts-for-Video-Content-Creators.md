@@ -3,10 +3,7 @@ A free community-led resource designed for Trailblazers who are eager to harness
 
 PRESENTED BY Community Sprint Team | March 2023
 
-##
 
-
-##
 ## Introduction
 
 Welcome to the ChatGPT Prompts for Video Content Creators, a free community-led resource designed for Salesforce Trailblazers worldwide who are eager to harness the power of ChatGPT prompts for inclusive video content.
