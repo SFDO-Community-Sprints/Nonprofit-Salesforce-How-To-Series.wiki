@@ -63,24 +63,15 @@ Pro Tips:
 5. **Identify the purpose:** Make sure the prompts align with the overall purpose of the video. The prompts should be relevant to the topic and help the viewer understand the content.
 6. **Break it down:** Divide the video into sections and write prompts for each section. This can help the viewer understand the structure of the video and what to expect.
 
-| Ready-to-Copy Prompt | Contributed by: Shelley Bolt & Vidya
+Ready-to-Copy Prompt | Contributed by: Shelley Bolt & Vidya
+
 Write a video script explaining how to _**[insert TOPIC DETAILS here]**_ using _**[insert DOCUMENTATION URL here]**_ for beginners. Limit video length to 2 minutes. Use a screencast narration style and explainer tone that is both informative and engaging. Do not name the narrator. Include lived experiences from the perspective of_ **Salesforce User** _. Include common pain points. Include clear step-by-step demonstrated details. Have a bias for impact value statements with numbers. Highlight pro tips. Use "Global English' to make content and context accessible for non-native comprehension. Don't use idioms. Be literal and stay away from metaphors and colloquial language. Keep sentences short. Use inclusive, accessible, first person-first plural language. Add branded intro "Let's take a look at how to…" Add branded outro"Check out NPSP documentation for more detail and best practices. Thanks for watching."
 
- |
-| --- |
 
-| ChatGPT ExampleWrite a video script explaining _ **how to get started with DLRS rollup summary** _ using _ **Salesforce Documentation URL:** _ [_ **https://www.freelikeapuppy.tech/post/tools-i-love-dlrs** _](https://www.freelikeapuppy.tech/post/tools-i-love-dlrs) for beginners. Limit video length to 2 minutes. Use a screencast narration style and explainer tone that is both informative and engaging. Do not name the narrator. Include lived experiences from the perspective of **Salesforce** _ **User** _. Include common pain points. Include clear step-by-step demonstrated details. Have a bias for impact value statements with numbers. Highlight pro tips. Use "Global English' to make content and context accessible for non-native comprehension. Don't use idioms. Be literal and stay away from metaphors and colloquial language. Keep sentences short. Use inclusive, accessible, first person-first plural language. Add branded intro "Let's take a look at how to…" Add branded outro"Check out NPSP documentation for more detail and best practices. Thanks for watching."
- |
-| --- |
+ChatGPT ExampleWrite a video script explaining _ **how to get started with DLRS rollup summary** _ using _ **Salesforce Documentation URL:** _ [_ **https://www.freelikeapuppy.tech/post/tools-i-love-dlrs** _](https://www.freelikeapuppy.tech/post/tools-i-love-dlrs) for beginners. Limit video length to 2 minutes. Use a screencast narration style and explainer tone that is both informative and engaging. Do not name the narrator. Include lived experiences from the perspective of **Salesforce** _ **User** _. Include common pain points. Include clear step-by-step demonstrated details. Have a bias for impact value statements with numbers. Highlight pro tips. Use "Global English' to make content and context accessible for non-native comprehension. Don't use idioms. Be literal and stay away from metaphors and colloquial language. Keep sentences short. Use inclusive, accessible, first person-first plural language. Add branded intro "Let's take a look at how to…" Add branded outro"Check out NPSP documentation for more detail and best practices. Thanks for watching."
 
-##
-## 3
 
-## . Cop
-
-## y E
-
-## dit Video Script Prompt
+## 3. Copy Edit Video Script Prompt
 
 Pro Tips:
 
