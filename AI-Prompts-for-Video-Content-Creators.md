@@ -32,7 +32,7 @@
 
 <p><em>Ready-to-Copy Prompt | Contributed by: Lori Gonzalez &amp; Jana Walker</em></p>
 
-<p> Write a how-to video series outline related to Salesforce [insert TOPIC DETAILS here]. Identify key subtopics from [insert DOCUMENTATION URL here]. For each subtopic, generate ideas for “tips”, “pain points”, “actions”, “specific examples”. Each specific example should demonstrate how to apply the advice in a real scenario and what the result could be. Each should be 4 sentences long. Contain as much information as possible with as little text as possible. Use “Global English” to make content and context accessible for non-native comprehension.
+<p> _Write a how-to video series outline related to Salesforce [insert TOPIC DETAILS here]. Identify key subtopics from [insert DOCUMENTATION URL here]. For each subtopic, generate ideas for “tips”, “pain points”, “actions”, “specific examples”. Each specific example should demonstrate how to apply the advice in a real scenario and what the result could be. Each should be 4 sentences long. Contain as much information as possible with as little text as possible. Use “Global English” to make content and context accessible for non-native comprehension._
 
 Optional [copy and paste help article] </p>
 
