@@ -40,18 +40,18 @@ Pro Tips:
 3. **Keep it focused** : Try to keep your topic specific and targeted. This can make it easier to create content that is concise and actionable.
 4. **Copy and paste the help article** directly into the prompt to improve generated subtopics.
 
-| Ready-to-Copy Prompt | Contributed by: Lori Gonzalez & Jana Walker
+Ready-to-Copy Prompt | Contributed by: Lori Gonzalez & Jana Walker
+
 Write a how-to video series outline related to Salesforce _**[insert TOPIC DETAILS here]**_. Identify key subtopics from _**[insert DOCUMENTATION URL here]**_. For each subtopic, generate ideas for "tips", "pain points", "actions", "specific examples". Each specific example should demonstrate how to apply the advice in a real scenario and what the result could be. Each should be 4 sentences long. Contain as much information as possible with as little text as possible. Use "Global English" to make content and context accessible for non-native comprehension.
 _**Optional [copy and paste help article]**_
- |
-| --- |
 
-| ChatGPT Example
+
+ChatGPT Example
+
 Write a how-to video series outline related to Salesforce _ **NPSP configure gift entry** _. Identify key subtopics from [_ **https://help.salesforce.com/s/articleView?id=sfdo.NPSP\_Gift\_Entry.htm&type=5** _](https://help.salesforce.com/s/articleView?id=sfdo.NPSP_Gift_Entry.htm&type=5). For each subtopic, generate ideas for "tips", "pain points", "actions", "specific examples". Each specific example should demonstrate how to apply the advice in a real scenario and what the result could be. Each should be 4 sentences long. Contain as much information as possible with as little text as possible. Use "Global English" to make content and context accessible for non-native comprehension.
- |
-| --- |
 
-##
+
+
 ## 2. Write Video Script Prompts
 
 Pro Tips:
