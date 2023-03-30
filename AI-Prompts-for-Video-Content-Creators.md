@@ -160,7 +160,7 @@ _**[insert text to translate - note: use quotation marks for all Salesforce prod
 [Rytr.me](https://rytr.me/)
 #### AI Prompt Repositories
 
-##### Github - [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts)
+Github - [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts)
 Blog-WriteSonic - [160 ChatGPT Prompts for Video Content](https://writesonic.com/blog/chatgpt-prompts/)
 Enablement Resources
 
