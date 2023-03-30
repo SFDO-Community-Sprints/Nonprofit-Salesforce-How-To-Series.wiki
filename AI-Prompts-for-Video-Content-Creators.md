@@ -1,11 +1,4 @@
 Salesforce.org - The Commons March 2023
-
-# AI
-
-# Prompts
-
-# for Video Content Creators
-
 A free community-led resource designed for Trailblazers who are eager to harness the power of AI prompts for inclusive video content
 
 PRESENTED BY
