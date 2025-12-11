@@ -21,5 +21,5 @@ We manage our projects in the Projects tab! From there you can see the progress 
 
 ## Steering Committee Members (we can help!)
 * Bill Florio [@billflorio]
-* Charies Van Liew [@charisevl]
-* Barbara Christensen [@barbarachristensen]
+* Emma Keeling
+* Hayley Tuller [@hayleytuller]
